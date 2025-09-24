@@ -1,0 +1,5 @@
+// === CASO DE TESTE: Todos os Operadores ===
+// Objetivo: Verificar reconhecimento de todos os operadores aritméticos
+// Tokens esperados: INT, PLUS, MINUS, TIMES, DIVIDE
+
+10 + 5 - 3 * 2 / 4

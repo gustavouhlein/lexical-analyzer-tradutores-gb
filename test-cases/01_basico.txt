@@ -1,0 +1,5 @@
+// === CASO DE TESTE: Expressão Básica ===
+// Objetivo: Testar tokens fundamentais (números, operadores, identificadores)
+// Tokens esperados: INT, PLUS, ID
+
+2 + a

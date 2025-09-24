@@ -1,0 +1,7 @@
+// === CASO DE TESTE: Espaços em Branco ===
+// Objetivo: Testar que espaços, tabs e quebras são ignorados
+// Tokens esperados: INT, MINUS, ID, TIMES
+
+123	-   var
+    *
+	result

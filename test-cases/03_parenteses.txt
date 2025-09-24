@@ -1,0 +1,5 @@
+// === CASO DE TESTE: Parênteses e Precedência ===
+// Objetivo: Testar reconhecimento de parênteses para agrupamento
+// Tokens esperados: LPAREN, RPAREN, INT, PLUS, TIMES
+
+(2 + 3) * 4

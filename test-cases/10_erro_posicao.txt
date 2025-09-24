@@ -1,0 +1,8 @@
+// === CASO DE TESTE: Erro com Posição ===
+// Objetivo: Verificar se a posição do erro é reportada corretamente
+// Resultado esperado: Erro no caractere '#' na linha 4, coluna específica
+
+var1 + var2
+num * 42
+// linha com erro abaixo
+ok + # + bad

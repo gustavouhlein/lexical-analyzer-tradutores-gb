@@ -1,0 +1,9 @@
+// === CASO DE TESTE: Comentários ===
+// Objetivo: Verificar se comentários são ignorados corretamente
+// Tokens esperados: INT, PLUS, ID (comentários devem ser ignorados)
+
+/* comentário de bloco
+   multi-linha */
+42 + x
+// comentário de linha
+/* outro bloco */ 0

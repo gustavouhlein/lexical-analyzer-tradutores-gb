@@ -1,0 +1,8 @@
+// === CASO DE TESTE: Expressão Complexa ===
+// Objetivo: Combinar todos os elementos suportados em uma expressão real
+// Tokens esperados: Todos os tipos de tokens
+
+/* Cálculo matemático complexo */
+(total + tax) * rate - discount
+// Resultado final
+result = ((100 + 15) * 1.2) - 10

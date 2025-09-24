@@ -1,0 +1,5 @@
+// === CASO DE TESTE: Erro Simples ===
+// Objetivo: Testar detecção de caractere inválido
+// Resultado esperado: Erro no caractere '@'
+
+5 + @ + 3

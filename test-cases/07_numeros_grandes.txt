@@ -1,0 +1,5 @@
+// === CASO DE TESTE: Números Grandes ===
+// Objetivo: Testar reconhecimento de números com muitos dígitos
+// Tokens esperados: INT (números grandes), DIVIDE
+
+999999999 / 123456789

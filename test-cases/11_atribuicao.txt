@@ -1,0 +1,7 @@
+// === CASO DE TESTE: Operador de Atribuição ===
+// Objetivo: Testar reconhecimento do operador de atribuição (=)
+// Tokens esperados: ID, ASSIGN, INT
+
+x = 42
+result = total + tax
+name = value

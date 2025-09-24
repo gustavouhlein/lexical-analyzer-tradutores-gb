@@ -1,0 +1,5 @@
+// === CASO DE TESTE: Tipos de Identificadores ===
+// Objetivo: Testar diferentes formatos de identificadores válidos
+// Tokens esperados: ID (vários tipos), PLUS
+
+var1 + _temp + $value + AbC_123
