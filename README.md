@@ -1,5 +1,10 @@
 # Analisador Léxico - Trabalho de Tradutores
 
+- GUSTAVO GILLI UHLEIN
+- MARCELO ORELLANA
+- MARCELO STRACK DAROS
+- WILLIAN ANDERSON SURIZ D’AMICO
+
 Este projeto implementa um analisador léxico (lexer) para expressões aritméticas usando a ferramenta **Jison-Lex**. O lexer é capaz de reconhecer tokens básicos como números, identificadores, operadores aritméticos, parênteses e comentários.
 
 ## Funcionalidades
